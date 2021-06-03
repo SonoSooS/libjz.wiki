@@ -1,0 +1,1 @@
+This is a placeholder page for a short overview of Java bytecodes, and how it affects Jazelle.
