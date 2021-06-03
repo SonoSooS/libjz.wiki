@@ -1,0 +1,1 @@
+This is a placeholder page for some details about how a conventional JIT-ted JVM has advantages or disadvantages over Jazelle, while mentioning some shortcomings which don't exist in interpreted/JIT-ted JVMs (like for example a GC mechanism).
