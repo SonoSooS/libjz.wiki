@@ -86,3 +86,20 @@ In Java mode, almost all registers are remapped to the Jazelle hardware, as seem
         </td>
     </tr>
 </table>
+
+# Jumping to Java mode
+
+The `BXJ` instruction is quite confusing, so think of it like this instead:
+>     BXJ LR, r12
+Where LR can't be changed, and using any register other than r12 is just wasting registers, as r12 gets corrupted by some Java instructions.
+
+For this reason, the recommended way to emit a `BXJ r12` is `.word 0xE12FFF2C`, as most assemblers don't even support this instruction, and using any register other than r12 is pointless. Other conditionals also work, and you just need to replace the highermost octet (`E` == AL-ways) to a conditional you want.
+
+With this syntax, it becomes a bit more clear on how to use it:
+- Branch to Java code existing at `LR`,
+- but if Jazelle has a problem, it branches to `r12` instead.
+
+Because the `BXJ` instruction doesn't return, the easiest way to properly jump to Java without assuming Jazelle state is:
+>     ADD r12, PC, #0
+>     BXJ r12
+>     @ PC only gets here if Jazelle is in invalid state
