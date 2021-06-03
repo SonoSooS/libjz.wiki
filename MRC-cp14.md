@@ -1,0 +1,2 @@
+This is a placeholder for documenting observed valid cp14 commands to control the Jazelle core.
+There should be a table or a h2 list with a ToC describing all coprocessor commands with greater detail than public info.
