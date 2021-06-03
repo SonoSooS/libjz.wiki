@@ -1,0 +1,1 @@
+This placeholder page will soon contain a table with all Java bytecode instructions, timings, and the observed behavior for each Java instruction, along with some quirks and unexpected register usage.
