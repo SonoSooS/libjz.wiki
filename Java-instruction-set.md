@@ -4,7 +4,7 @@ This placeholder page will soon contain a table with all Java bytecode instructi
 
 # Instruction set
 
-Here is the Java instruction set as found on Wikipedia, except some instructions translate easily to ARM instructions, and some are always callbacks.
+Here is the Java instruction set [as found on Wikipedia](https://en.wikipedia.org/wiki/Java_bytecode_instruction_listings), except some instructions translate easily to ARM instructions, and some are always callbacks.
 
 The `HW` column represents how an instruction is handled by Jazelle:
 |HW | Description |
