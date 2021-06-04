@@ -31,7 +31,14 @@ In Java mode, almost all registers are remapped to the Jazelle hardware, as seem
             Vector table register<br/>
             <br/>
             Check the r5 handler table page<br/>
-            to properly setup this register.
+            to properly setup this register.<br/>
+            <br/>
+            <ul>
+                <li><code>0:1 - stacktop register index, works like r6</code></li>
+                <li><code>2:4 - stack element count?</code> never observed more than 4</li>
+                <li><code>5:11 - unknown</code> more experimentation required</li>
+                <li><code>12:31 - real r5 table address</code></li>
+            </ul>
         </td>
     </tr>
     <tr>
@@ -78,12 +85,7 @@ In Java mode, almost all registers are remapped to the Jazelle hardware, as seem
     </tr>
     <tr>
         <td align="right">PC</td>
-        <td>
-            Java PC during Java bytecode execution<br/>
-            <br/>
-            Observed Java PC on CPU exception.<br/>
-            <strong>TODO: double check if memory serves correct</strong>
-        </td>
+        <td>Java PC during Java bytecode execution</td>
     </tr>
 </table>
 
